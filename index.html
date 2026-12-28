@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Courier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <div>
+        <p class="eyebrow">Royal Sky Fleet</p>
+        <h1>Dragon Courier</h1>
+      </div>
+      <div class="hud" aria-label="Game status">
+        <div class="hud-item">
+          <span>Distance</span>
+          <strong id="distance">0 m</strong>
+        </div>
+        <div class="hud-item">
+          <span>Time</span>
+          <strong id="timer">60</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="game-stage" aria-label="Dragon Courier game">
+      <canvas id="game-canvas" width="960" height="540"></canvas>
+      <div id="game-overlay" class="game-overlay">
+        <p class="overlay-kicker">The morning route awaits</p>
+        <h2 id="overlay-title">Dragon Courier</h2>
+        <p id="overlay-message">Collect parcels and deliver them before the bell.</p>
+        <button id="start-button" type="button">Start Flight</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
